@@ -4,19 +4,18 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am 郝博文 (Bowen Hao), a Ph.D. student at Northeast Normal University (东北师范大学). 
+
+Email: bowenhao706@nenu.edu.cn
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Your Research Area 1:** keyword 1, keyword 2
+- **Your Research Area 2:** keyword 3, keyword 4
 
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[2026]** Welcome to my homepage.
 
 {% include_relative _includes/publications.md %}
 
