@@ -10,8 +10,7 @@ Email: bowenhao706@nenu.edu.cn
 
 ## Research Interests
 
-- **Your Research Area 1:** keyword 1, keyword 2
-- **Your Research Area 2:** keyword 3, keyword 4
+- My research interests will be updated soon.
 
 ## News
 
